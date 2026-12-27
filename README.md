@@ -2,7 +2,7 @@
 
 Order dispatch and live tracking backend: Node.js, Express, PostgreSQL. One deployable.
 
-- Live URL: _add your Render URL here_
+- Live URL: https://tomato-live-auhb.onrender.com
 - API docs: `/docs` (OpenAPI JSON at `/openapi.json`)
 - Design: [ARCHITECTURE.md](ARCHITECTURE.md)
 
